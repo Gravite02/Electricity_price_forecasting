@@ -1,0 +1,11 @@
+pandas
+numpy
+matplotlib
+requests
+yfinance
+lightgbm
+scikit-learn
+holidays
+joblib
+gradio
+shap

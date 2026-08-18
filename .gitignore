@@ -1,0 +1,20 @@
+# Generated model artifacts (regenerate by running the notebook)
+model_lightgbm_final.pkl
+feature_list.pkl
+model_config.pkl
+app_test_predictions.csv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# OS / editor cruft
+.DS_Store
+.vscode/
+.idea/
